@@ -2,12 +2,12 @@
 import { Routes, Route, useLocation } from "react-router-dom";
 
 // importing pages
-import Navbar from "./components/layout/Navbar";
-import Footer from "./components/layout/Footer";
+import Navbar from "./components/layout/navbar";
+import Footer from "./components/layout/footer";
 
-import Hero from "./components/common/Hero";
-import Categories from "./components/common/Categories";
-import FeaturedMedicines from "./components/common/FeaturedMedicines";
+import Hero from "./components/common/hero";
+import Categories from "./components/common/categories";
+import FeaturedMedicines from "./components/common/featuredMedicines";
 import Cart from "./pages/Cart/cart";
 import MedicineDetails from "./pages/MedicineDetails/medicineDetails";
 import Checkout from "./pages/Checkout/checkout";
