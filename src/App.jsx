@@ -12,7 +12,7 @@ import Cart from "./pages/Cart/cart";
 import MedicineDetails from "./pages/MedicineDetails/medicineDetails";
 import Checkout from "./pages/Checkout/checkout";
 import Medicines from "./pages/Medicines/medicines";
-import About from "./pages/about/about";
+import About from "./pages/About/about";
 import Contact from "./pages/Contact/contact";
 import Dashboard from "./pages/Dashboard/dashboard";
 import ProductsManagement from "./pages/Dashboard/productsManagement";
