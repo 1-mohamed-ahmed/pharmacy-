@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+.inputs {
+  @apply w-full border border-gray-300 rounded-lg px-4 py-3 pr-12 outline-none focus:border-green-600 focus:ring-2 focus:ring-green-100;
+}
